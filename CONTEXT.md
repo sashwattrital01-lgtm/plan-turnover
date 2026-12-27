@@ -93,3 +93,7 @@ uv run --locked pytest -q                          # 10 passed
 uv run --locked ruff check .
 uv run --locked ruff format --check .
 ```
+
+## Service integration
+
+Verified 0c91cd7 with the FastAPI service on 27 December 2026. The 23 Python tests passed, including evidence checks against the installed engine. The service normalizes query inputs and tags each response with an identifier derived from the inputs and the result. CSV and PDF export routes share the same identifier. Run uv run --locked python -m pytest -q to verify the integration.
