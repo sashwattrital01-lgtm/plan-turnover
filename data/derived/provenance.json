@@ -1,0 +1,488 @@
+{
+  "source": "Centers for Medicare & Medicaid Services (CMS) Part C & D Star Ratings Data Tables",
+  "source_url": "https://www.cms.gov/medicare/health-drug-plans/part-c-d-performance-data",
+  "measure_label": "Members Choosing to Leave the Plan",
+  "measure_cmit_id": "00446-01-C-PARTC",
+  "exclusions": [
+    "Part D 'Members Choosing to Leave the Plan' (D03/D04/D05)",
+    "All Star Ratings scores, domain stars, summary ratings, and cut points",
+    "PDP and Employer/Union Direct Contract PDP rows (not required to report Part C measure)",
+    "Any beneficiary-level or private records (annual contract aggregates only)"
+  ],
+  "snapshot_date": "2026-12-27",
+  "releases": [
+    {
+      "star_year": 2015,
+      "measurement_year": 2013,
+      "measure_code": "C30",
+      "release_label": "Fall 2014 / Spring 2015",
+      "zip_url": "https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovgenin/downloads/2015_star_ratings_and_display_measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2016,
+      "measurement_year": 2014,
+      "measure_code": "C27",
+      "release_label": "Fall 2015 / Spring 2016",
+      "zip_url": "https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovgenin/downloads/2016_star_ratings_and_display_measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2017,
+      "measurement_year": 2015,
+      "measure_code": "C27",
+      "release_label": "Fall 2016 / Spring 2017",
+      "zip_url": "https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovgenin/downloads/2017_star_ratings_and_display_measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2018,
+      "measurement_year": 2016,
+      "measure_code": "C29",
+      "release_label": "Fall 2017 / Spring 2018",
+      "zip_url": "https://www.cms.gov/medicare/prescription-drug-coverage/prescriptiondrugcovgenin/downloads/2018-star-ratings-and-display-measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2019,
+      "measurement_year": 2017,
+      "measure_code": "C30",
+      "release_label": "Fall 2018 / Spring 2019",
+      "zip_url": "https://www.cms.gov/files/zip/2019-star-ratings-and-display-measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2020,
+      "measurement_year": 2018,
+      "measure_code": "C29",
+      "release_label": "Oct 21, 2019",
+      "zip_url": "https://www.cms.gov/files/zip/2020-star-ratings-and-display-measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": "1.5 (star weight only; unused)"
+    },
+    {
+      "star_year": 2021,
+      "measurement_year": 2019,
+      "measure_code": "C28",
+      "release_label": "Oct 8, 2020",
+      "zip_url": "https://www.cms.gov/files/zip/2021-star-ratings-and-display-measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2022,
+      "measurement_year": 2020,
+      "measure_code": "C24",
+      "release_label": "Oct 6, 2021",
+      "zip_url": "https://www.cms.gov/files/zip/2022-star-ratings-and-display-measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2023,
+      "measurement_year": 2021,
+      "measure_code": "C24",
+      "release_label": "Oct 4, 2022",
+      "zip_url": "https://www.cms.gov/files/zip/2023-star-ratings-and-display-measures.zip",
+      "tech_notes_url": null,
+      "star_weight_note": ""
+    },
+    {
+      "star_year": 2024,
+      "measurement_year": 2022,
+      "measure_code": "C26",
+      "release_label": "Jul 2, 2024 (recalculated)",
+      "zip_url": "https://www.cms.gov/files/zip/2024-star-ratings-data-tables-jul-2-2024.zip",
+      "tech_notes_url": "https://www.cms.gov/files/document/2024-star-ratings-technical-notes.pdf",
+      "star_weight_note": "4.0 (star weight only; unused)"
+    },
+    {
+      "star_year": 2025,
+      "measurement_year": 2023,
+      "measure_code": "C26",
+      "release_label": "Dec 2, 2024",
+      "zip_url": "https://www.cms.gov/files/zip/2025-star-ratings-data-tables.zip",
+      "tech_notes_url": "https://www.cms.gov/files/document/2025-star-ratings-technical-notes.pdf",
+      "star_weight_note": "4.0 (star weight only; unused)"
+    },
+    {
+      "star_year": 2026,
+      "measurement_year": 2024,
+      "measure_code": "C29",
+      "release_label": "Oct 8, 2025 (ZIP updated Aug 17, 2026)",
+      "zip_url": "https://www.cms.gov/files/zip/2026-star-ratings-data-tables.zip",
+      "tech_notes_url": "https://www.cms.gov/files/document/2026-star-ratings-technical-notes.pdf",
+      "star_weight_note": "2.0 (star weight only; unused)"
+    },
+    {
+      "star_year": 2027,
+      "measurement_year": 2025,
+      "measure_code": "C28",
+      "release_label": "Oct 8, 2026",
+      "zip_url": "https://www.cms.gov/files/zip/2027-star-ratings-data-tables-oct-8-2026.zip",
+      "tech_notes_url": "https://www.cms.gov/files/document/2027-star-ratings-technical-notes.pdf",
+      "star_weight_note": "2.0 (star weight only; unused)"
+    }
+  ],
+  "vintages": [
+    {
+      "star_year": 2015,
+      "measurement_year": 2013,
+      "vintage_id": "2015_fall",
+      "vintage_kind": "fall",
+      "release_date": "2014-10-03",
+      "measure_code": "C30",
+      "column_header": "C30: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2013 - 12/31/2013",
+      "source_member": "2015 Star Ratings Fall Release (10_2014)/2015_Report_Card_Master_Table_2014_10_03_data.csv",
+      "record_count": 691
+    },
+    {
+      "star_year": 2015,
+      "measurement_year": 2013,
+      "vintage_id": "2015_spring",
+      "vintage_kind": "spring",
+      "release_date": "2015-04-10",
+      "measure_code": "C30",
+      "column_header": "C30: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2013 - 12/31/2013",
+      "source_member": "2015 Star Ratings Spring Release (04_2015)/2015_Report_Card_Master_Table_2015_04_10_data.csv",
+      "record_count": 692
+    },
+    {
+      "star_year": 2016,
+      "measurement_year": 2014,
+      "vintage_id": "2016_fall",
+      "vintage_kind": "fall",
+      "release_date": "2015-10-02",
+      "measure_code": "C27",
+      "column_header": "C27: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2014 - 12/31/2014",
+      "source_member": "2016 Star Ratings Fall Release (10_2015)/2016_Report_Card_Master_Table_2015_10_02_data.csv",
+      "record_count": 642
+    },
+    {
+      "star_year": 2016,
+      "measurement_year": 2014,
+      "vintage_id": "2016_spring",
+      "vintage_kind": "spring",
+      "release_date": "2016-04-07",
+      "measure_code": "C27",
+      "column_header": "C27: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2014 - 12/31/2014",
+      "source_member": "2016 Star Ratings Spring Release (04_2016)/2016_Report_Card_Master_Table_2016_04_07_data.csv",
+      "record_count": 642
+    },
+    {
+      "star_year": 2017,
+      "measurement_year": 2015,
+      "vintage_id": "2017_fall",
+      "vintage_kind": "fall",
+      "release_date": "2016-10-26",
+      "measure_code": "C27",
+      "column_header": "C27: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2015 - 12/31/2015",
+      "source_member": "2017 Star Ratings Fall Release (10_2016)/2017_Report_Card_Master_Table_2016_10_26_data.csv",
+      "record_count": 607
+    },
+    {
+      "star_year": 2017,
+      "measurement_year": 2015,
+      "vintage_id": "2017_spring",
+      "vintage_kind": "spring",
+      "release_date": "2017-07-10",
+      "measure_code": "C27",
+      "column_header": "C27: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2015 - 12/31/2015",
+      "source_member": "2017 Star Ratings Spring Release (07_2016)/2017_Report_Card_Master_Table_2017_07_10_data.csv",
+      "record_count": 606
+    },
+    {
+      "star_year": 2018,
+      "measurement_year": 2016,
+      "vintage_id": "2018_fall",
+      "vintage_kind": "fall",
+      "release_date": "2017-11-01",
+      "measure_code": "C29",
+      "column_header": "C29: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2016 \u2013 12/31/2016",
+      "source_member": "2018 Star Ratings Fall Release (11_2017)/2018_Report_Card_Master_Table_2017_11_01_data.csv",
+      "record_count": 631
+    },
+    {
+      "star_year": 2018,
+      "measurement_year": 2016,
+      "vintage_id": "2018_spring",
+      "vintage_kind": "spring",
+      "release_date": "2018-03-28",
+      "measure_code": "C29",
+      "column_header": "C29: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2016 \u2013 12/31/2016",
+      "source_member": "2018 Star Ratings Spring Release (04_2018)/2018_Report_Card_Master_Table_2018_03_28_data.csv",
+      "record_count": 631
+    },
+    {
+      "star_year": 2019,
+      "measurement_year": 2017,
+      "vintage_id": "2019_fall",
+      "vintage_kind": "fall",
+      "release_date": "2018-11-13",
+      "measure_code": "C30",
+      "column_header": "C30: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2017 \u2013 12/31/2017",
+      "source_member": "2019 Part C and D Medicare Star Ratings Data (v04 12 2019) [ZIP, 9MB].zip :: 2019 Star Ratings Fall Release (11_2018)/2019_Report_Card_Master_Table_2018_11_13_data.csv",
+      "record_count": 660
+    },
+    {
+      "star_year": 2019,
+      "measurement_year": 2017,
+      "vintage_id": "2019_spring",
+      "vintage_kind": "spring",
+      "release_date": "2019-03-26",
+      "measure_code": "C30",
+      "column_header": "C30: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2017 \u2013 12/31/2017",
+      "source_member": "2019 Part C and D Medicare Star Ratings Data (v04 12 2019) [ZIP, 9MB].zip :: 2019 Star Ratings Spring Release (04_2019)/2019_Report_Card_Master_Table_2019_03_26_data.csv",
+      "record_count": 660
+    },
+    {
+      "star_year": 2020,
+      "measurement_year": 2018,
+      "vintage_id": "2020_annual",
+      "vintage_kind": "annual",
+      "release_date": "2019-10-21",
+      "measure_code": "C29",
+      "column_header": "C29: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2018 \u2013 12/31/2018",
+      "source_member": "2020 Star Ratings Data Table (Oct 21 2019).zip :: 2020 Star Ratings Data Table - Measure Data (Oct 21 2019).csv",
+      "record_count": 743
+    },
+    {
+      "star_year": 2021,
+      "measurement_year": 2019,
+      "vintage_id": "2021_annual",
+      "vintage_kind": "annual",
+      "release_date": "2020-10-08",
+      "measure_code": "C28",
+      "column_header": "C28: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2019 \u2013 12/31/2019",
+      "source_member": "2021 Star Ratings Data Table (Oct 08 2020).zip :: 2021 Star Ratings Data Table - Measure Data (Oct 08 2020).csv",
+      "record_count": 816
+    },
+    {
+      "star_year": 2022,
+      "measurement_year": 2020,
+      "vintage_id": "2022_annual",
+      "vintage_kind": "annual",
+      "release_date": "2021-10-06",
+      "measure_code": "C24",
+      "column_header": "C24: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2020 \u2013 12/31/2020",
+      "source_member": "2022 Star Ratings Data Table (Oct 06 2021).zip :: 2022 Star Ratings Data Table - Measure Data (Oct 06 2021).csv",
+      "record_count": 850
+    },
+    {
+      "star_year": 2023,
+      "measurement_year": 2021,
+      "vintage_id": "2023_annual",
+      "vintage_kind": "annual",
+      "release_date": "2022-10-04",
+      "measure_code": "C24",
+      "column_header": "C24: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2021 \u2013 12/31/2021",
+      "source_member": "2023 Star Ratings Data Tables (Oct 04 2022).zip :: 2023 Star Ratings Data Table - Measure Data (Oct 04 2022).csv",
+      "record_count": 875
+    },
+    {
+      "star_year": 2024,
+      "measurement_year": 2022,
+      "vintage_id": "2024_annual",
+      "vintage_kind": "annual",
+      "release_date": "2024-07-02",
+      "measure_code": "C26",
+      "column_header": "C26: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2022 \u2013 12/31/2022",
+      "source_member": "2024 Star Ratings Data Table - Measure Data (Jul 2 2024).csv",
+      "record_count": 857
+    },
+    {
+      "star_year": 2025,
+      "measurement_year": 2023,
+      "vintage_id": "2025_annual",
+      "vintage_kind": "annual",
+      "release_date": "2024-12-02",
+      "measure_code": "C26",
+      "column_header": "C26: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2023 \u2013 12/31/2023",
+      "source_member": "2025 Star Ratings Data Table - Measure Data (Dec 2 2024).csv",
+      "record_count": 789
+    },
+    {
+      "star_year": 2026,
+      "measurement_year": 2024,
+      "vintage_id": "2026_annual",
+      "vintage_kind": "annual",
+      "release_date": "2025-10-08",
+      "measure_code": "C29",
+      "column_header": "C29: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2024 \u2013 12/31/2024",
+      "source_member": "Master Tables Individual Files 8 17 26/2026 Star Ratings Data Table - Measure Data (Oct 8 2025).csv",
+      "record_count": 769
+    },
+    {
+      "star_year": 2027,
+      "measurement_year": 2025,
+      "vintage_id": "2027_annual",
+      "vintage_kind": "annual",
+      "release_date": "2026-10-08",
+      "measure_code": "C28",
+      "column_header": "C28: Members Choosing to Leave the Plan",
+      "measurement_period": "01/01/2025 \u2013 12/31/2025",
+      "source_member": "2027 Star Ratings Data Table - Measure Data (Oct 8 2026).csv",
+      "record_count": 735
+    }
+  ],
+  "raw_files": [
+    {
+      "star_year": 2015,
+      "role": "2015_data_zip",
+      "path": "2015.zip",
+      "size_bytes": 11310637,
+      "sha256": "616e1e8892eba25ce8fdef9916b0a542f5036ae71af488d9655dabee019c1a0c",
+      "last_modified": null
+    },
+    {
+      "star_year": 2016,
+      "role": "2016_data_zip",
+      "path": "2016.zip",
+      "size_bytes": 11527476,
+      "sha256": "703f32f785abee4589988596ff66bc88c167840f7355740f1327ecfda25e60b2",
+      "last_modified": null
+    },
+    {
+      "star_year": 2017,
+      "role": "2017_data_zip",
+      "path": "2017.zip",
+      "size_bytes": 16391876,
+      "sha256": "d8b2c49a82bb478be7a00b4f00c1a7fea9cb07a780a831068145e115e764c364",
+      "last_modified": null
+    },
+    {
+      "star_year": 2018,
+      "role": "2018_data_zip",
+      "path": "2018.zip",
+      "size_bytes": 12680387,
+      "sha256": "8385074d8af4577c9c4dc842bdc66adb32f9e918440307f082bcc0caaa0e1f8f",
+      "last_modified": null
+    },
+    {
+      "star_year": 2019,
+      "role": "2019_data_zip",
+      "path": "2019.zip",
+      "size_bytes": 13448073,
+      "sha256": "6d7f51305e139f17cfd259a8188ad319799b05119fc41e30f1d535ecceb3ea68",
+      "last_modified": null
+    },
+    {
+      "star_year": 2020,
+      "role": "2020_data_zip",
+      "path": "2020.zip",
+      "size_bytes": 13160346,
+      "sha256": "541f8b0f5eb369711f7fdb4465e7bb38682bd2121eca92324703f33890990f5b",
+      "last_modified": null
+    },
+    {
+      "star_year": 2021,
+      "role": "2021_data_zip",
+      "path": "2021.zip",
+      "size_bytes": 18011344,
+      "sha256": "a88baf2853db5e56a1023fc522c5d13f4ee56d5df67384149b86119ce2fd317d",
+      "last_modified": null
+    },
+    {
+      "star_year": 2022,
+      "role": "2022_data_zip",
+      "path": "2022.zip",
+      "size_bytes": 12413382,
+      "sha256": "94fd464a094e93cd083ecb7303bee0e818e113c9c47aa76025c950fb6769aed7",
+      "last_modified": null
+    },
+    {
+      "star_year": 2023,
+      "role": "2023_data_zip",
+      "path": "2023.zip",
+      "size_bytes": 22150097,
+      "sha256": "70aeaa64b62e7a6fd62d6fbd45da33fd1c4c447305a5c4ad5d9f9af0e9c6bf7b",
+      "last_modified": null
+    },
+    {
+      "star_year": 2024,
+      "role": "2024_data_zip",
+      "path": "2024.zip",
+      "size_bytes": 2562553,
+      "sha256": "7783e575333b2cd2033a3525b63ffd348f828d4add67f0dcb529dbf101407ac4",
+      "last_modified": null
+    },
+    {
+      "star_year": 2024,
+      "role": "2024_tech_notes_pdf",
+      "path": "2024_tech_notes.pdf",
+      "size_bytes": 13999057,
+      "sha256": "5c0034a2588396b681b6c0869ffa48179b7fdea5cf881c3fd94fe67792a1ee40",
+      "last_modified": null
+    },
+    {
+      "star_year": 2025,
+      "role": "2025_data_zip",
+      "path": "2025.zip",
+      "size_bytes": 2449297,
+      "sha256": "d604695156a05cc9c52e1775fc9de848c6124f4a9096fb03bdad78790d60750a",
+      "last_modified": null
+    },
+    {
+      "star_year": 2025,
+      "role": "2025_tech_notes_pdf",
+      "path": "2025_tech_notes.pdf",
+      "size_bytes": 3140750,
+      "sha256": "d74b10e973d7cde40c00aa768327974e7361bcfb5be90fb3f5284b8912776087",
+      "last_modified": null
+    },
+    {
+      "star_year": 2026,
+      "role": "2026_data_zip",
+      "path": "2026.zip",
+      "size_bytes": 2168534,
+      "sha256": "a72f4f4965239e12b3b264c843a71ea6bbd9c655547be5b1f95b3b0df4d1cde7",
+      "last_modified": null
+    },
+    {
+      "star_year": 2026,
+      "role": "2026_tech_notes_pdf",
+      "path": "2026_tech_notes.pdf",
+      "size_bytes": 4915069,
+      "sha256": "0ae91dbccbbdc7c657a69746d70425a8174d288093062fad96865f9bdee2a1d0",
+      "last_modified": null
+    },
+    {
+      "star_year": 2027,
+      "role": "2027_data_zip",
+      "path": "2027.zip",
+      "size_bytes": 2974982,
+      "sha256": "2704032d3f72e71a763aac075a8449e382ca07834417b1da53995b70d54e9967",
+      "last_modified": null
+    },
+    {
+      "star_year": 2027,
+      "role": "2027_tech_notes_pdf",
+      "path": "2027_tech_notes.pdf",
+      "size_bytes": 3286722,
+      "sha256": "a4a8865168de27df8546f2b228d7c1786c01379255ee403c3b205ae82b19f4fd",
+      "last_modified": null
+    }
+  ]
+}
